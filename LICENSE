@@ -1,0 +1,319 @@
+SuperPM by IMH
+Copyright 2026 Islam Muhammad Salaheldin Hegazy <islam.hedjazy@gmail.com>
+"IMH" is the abbreviation of the name of Islam Muhammad Salaheldin Hegazy.
+
+This software is licensed under the SuperPM Licence with No-Resale Condition,
+version 1.0 (identifier: LicenseRef-SuperPM-1.0). This licence is based on the
+Apache License, Version 2.0, and differs from it: the condition in Part 1 below
+is added and prevails. It is not the Apache License, and the Apache Software
+Foundation has not issued, reviewed or endorsed it.
+
+This licence has two parts, and both are part of it. Part 1 below is the SuperPM
+No-Resale Condition. Part 2 holds the general terms, based on the text of the
+Apache License, Version 2.0, and applies subject to Part 1.
+
+The SuperPM MPP connector for Windows is a separate download with its own
+terms. It is not part of the Software and this licence does not cover it.
+
+================================================================================
+PART 1: SuperPM No-Resale Condition, version 1.0
+================================================================================
+
+This Licence has two parts, and both are part of it: Part 1, the SuperPM
+No-Resale Condition ("this condition"), and Part 2, the general terms. "Licence"
+means Part 1 and Part 2 together. The Software is provided to you by the
+Licensor under this Licence. "Software" means the Work as defined in Part 2, and
+"Derivative Works" has the meaning given in Part 2.
+
+"Skills" means the skills of the Software, which in this release are named:
+superpm-analyse, superpm-assistant, superpm-eg-bnk, superpm-escalator,
+superpm-head, superpm-mpp, superpm-mpp-mobile, superpm-negotiator,
+superpm-noregion, superpm-orchestrator, superpm-pcidss, superpm-pmcore,
+superpm-ps, superpm-reporter, superpm-sa-bnk and superpm-sm. Any skill added in
+a later version of the Software is a Skill too, and is subject to this Licence,
+or to a later version of this Licence if the Licensor issues one for that
+version of the Software. Each Skill includes all of its files. This Licence
+applies to the Software as a whole, to each Skill, and to every part of each
+Skill, in the same way.
+
+1. No resale. Notwithstanding any other provision of the Licence, the Licence
+   does not grant you the right to Sell the Software or Derivative Works.
+   "Sell" means to sell, rent, lease or license the Software or Derivative
+   Works to others, or to provide them to others as a product, as part of a
+   product, or as a hosted or managed service, for a fee or other
+   consideration.
+
+2. What stays allowed. You may use the Software and Derivative Works in your own
+   work, including paid work for an employer or for clients. You may charge for
+   services you perform yourself in connection with the Software: installing it,
+   configuring or customising it, and training people to use it, provided the
+   Software and any Derivative Works are passed on free of charge and under this
+   condition. Documents, plans, reports and other outputs you produce by using
+   the Software, including outputs made from templates supplied with it, are
+   yours and are not restricted by this condition. Nothing in this clause gives
+   you any right in the Licensor's names, marks, logos or brand artwork (clause
+   6).
+
+3. Derivative Works and no relicensing. This condition applies to every
+   Derivative Work. It may not be removed, altered or replaced. Any additional
+   or different terms you apply to your modifications under section 4 of Part 2
+   may operate only as a supplementary addendum for those modifications: they
+   may not restrict any recipient's rights under this Licence, and they may not
+   permit what this condition forbids. Every copy of the Software or of a
+   Derivative Work must include this Licence in full. The Software and every
+   Derivative Work, as a whole, remain governed by this Licence and may be
+   distributed only under it. They may not be relicensed or redistributed under
+   the Apache License, Version 2.0, alone, or under any other licence. That Part
+   2 is based on the Apache License gives no right to do so. This does not limit
+   the Licensor. A Contribution (section 5 of Part 2) is licensed to the
+   Licensor under Part 2 alone.
+
+4. Ending. Your rights under the Licence end automatically if you breach this
+   condition and do not cure the breach within 32 days of written notice from
+   the Licensor. Written notice may be given by email to an address you have
+   made known to the Licensor, or by a public notice in the Software's official
+   repository (named below, after clause 9) that identifies the breach.
+
+5. Third-party materials. This condition does not apply to third-party
+   materials distributed with the Software and listed in the NOTICE file,
+   which remain under their own licences.
+
+6. Names, marks and logos. As stated in section 6 of Part 2, no right is granted
+   to use the names "SuperPM" or "SuperPM by IMH", or the Licensor's other trade
+   names, trade marks or service marks, registered or not. The Licensor's logos,
+   icons and other brand artwork for SuperPM by IMH are not part of the Software
+   and are not licensed under this Licence, even where a copy of them is
+   distributed with the Software or shown in its documentation. The Licensor
+   keeps all rights in them, including copyright and trade mark rights,
+   registered or not. You may not reproduce, modify, distribute or display them,
+   or use them or anything confusingly similar to them, without the Licensor's
+   prior written permission. In particular, no right is given to use them, or
+   anything confusingly similar to them, in a Derivative Work, including a
+   locally customised variant of the Software, or in any other work, or in any
+   way likely to cause confusion about the origin of the Software or of any
+   other software, or to suggest that other software comes from, or is endorsed
+   by, the Licensor. This does not limit what section 6 of Part 2 allows for
+   describing the origin of the Work. Three things are allowed without
+   permission: (a) leaving the name "SuperPM by IMH" where the Software itself
+   writes it into an output; (b) passing on the Licensor's logos, icons and
+   artwork unchanged, as part of an unmodified copy of the Software; (c) keeping
+   the Skills' own names, which begin with "superpm-", in a Derivative Work,
+   despite the restriction above on the name "SuperPM", as long as the
+   Derivative Work as a whole carries a different name and is not presented as
+   the Licensor's or as endorsed by the Licensor.
+
+7. mppkit. "mppkit" means the code and files in the folder
+   skills/superpm-mpp-mobile/mppkit, in whole or in part, wherever they are
+   placed and however they are named. Notwithstanding any other provision of the
+   Licence, the Licence does not grant you the right to modify mppkit or to
+   prepare Derivative Works of it. You may use, reproduce and distribute mppkit
+   only unmodified, and only as part of (a) the Software as the Licensor
+   distributes it, or (b) a Derivative Work that contains every one of the
+   Skills in the release of the Software from which mppkit was taken. In such a
+   Derivative Work the Skills may be modified but none may be removed, and
+   mppkit may be used only by the Skill superpm-mpp-mobile. You may not use
+   mppkit separately from the Software: in or as another application, library,
+   product or service, whether or not for a fee. This clause adds a limit for
+   mppkit. It takes nothing away from the protection this Licence gives to any
+   Skill or to the rest of the Software.
+
+8. No warranty and no liability. The Software is provided "AS IS", without
+   warranties, and with the limits on liability, as set out in sections 7 and 8
+   of Part 2. Nothing in Part 1 widens any warranty or liability.
+
+9. Precedence. Where Part 1 and Part 2 conflict, Part 1 prevails.
+
+Licensor: Islam Muhammad Salaheldin Hegazy ("IMH") (islam.hedjazy@gmail.com).
+Software: SuperPM by IMH.
+Official repository:
+https://github.com/islamhedjazy-afk/superpmbyimh-skillsuite-claude-public
+or a later address that the Licensor names in a later release of the Software.
+
+================================================================================
+PART 2: General terms, based on the Apache License, Version 2.0, January 2004
+http://www.apache.org/licenses/
+================================================================================
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "Licence" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Part 1 and by Sections 1 through 9
+      of this Part 2.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the Licence.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this Licence.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the Licence, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the notice below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this Licence, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright Licence. Subject to the terms and conditions of
+      this Licence, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright licence to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent Licence. Subject to the terms and conditions of
+      this Licence, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent licence to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such licence applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licences
+      granted to You under this Licence for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this Licence; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the Licence. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the Licence.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different licence terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this Licence.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this Licence, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate licence agreement you may have executed
+      with Licensor regarding such Contributions.
+      For the avoidance of doubt, Part 1 clause 3 governs the licensing
+      of Contributions to the Licensor.
+
+   6. Trademarks. This Licence does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this Licence.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this Licence or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      Licence. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   Notice for the files of the Software:
+
+   Copyright 2026 Islam Muhammad Salaheldin Hegazy
+
+   Licensed under the SuperPM Licence with No-Resale Condition, version 1.0,
+   which is based on the Apache License, Version 2.0. You may not use this
+   file except in compliance with that licence.
