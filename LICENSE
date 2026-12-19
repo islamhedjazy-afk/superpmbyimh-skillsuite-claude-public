@@ -72,7 +72,15 @@ Skill, in the same way.
    condition and do not cure the breach within 32 days of written notice from
    the Licensor. Written notice may be given by email to an address you have
    made known to the Licensor, or by a public notice in the Software's official
-   repository (named below, after clause 12) that identifies the breach.
+   repository (named below, after clause 12) that identifies the breach. When
+   your rights end under this clause:
+   (a) you must stop using the Software and Derivative Works and delete all
+       copies you hold; and
+   (b) where you are a Legal Entity, any right of any individual to use the
+       Software or Derivative Works on your behalf ends too, and every
+       individual who used them on your behalf must delete every copy used for
+       that purpose.
+   Clause 11's list of clauses that continue after your rights end applies.
 
 5. Third-party materials. This condition does not apply to third-party
    materials distributed with the Software and listed in the NOTICE file,
@@ -136,20 +144,20 @@ Skill, in the same way.
     this clause applies to every Derivative Work. It applies to the Software and
     Derivative Works only, not to third-party materials under clause 5. Making
     the Software or a Derivative Work publicly available, such as in a public
-    repository, is not by itself giving it for use within the Excluded Area, but
-    it grants no permission to anyone within the Excluded Area to obtain,
-    install or use it.
+    repository, is not by itself giving, distributing or making available a copy
+    for use within the Excluded Area, but it grants no permission to anyone
+    within the Excluded Area to obtain, install or use it.
 
 11. Ending for the Excluded Area. Clause 4's notice and cure period do not apply
     to a breach of clause 10. Notwithstanding that the grants in Part 2 are
     stated to be irrevocable, your rights under the Licence end immediately and
     without notice if you breach clause 10; you must then stop using the
     Software and Derivative Works and delete all copies you hold. Where a Legal
-    Entity's rights end, they also end for any use of the Software or Derivative
-    Works on that Legal Entity's behalf, and every individual who used them on
-    its behalf must delete every copy used for that purpose. Clauses 6, 8, 9,
-    10, 11 and 12 of Part 1 and sections 6, 7 and 8 of Part 2 continue after
-    your rights end, however they end.
+    Entity's rights end, any right of any individual to use the Software or
+    Derivative Works on that Legal Entity's behalf ends too, and every
+    individual who used them on its behalf must delete every copy used for that
+    purpose. Clauses 6, 8, 9, 10, 11 and 12 of Part 1 and sections 6, 7 and 8 of
+    Part 2 continue after your rights end, however they end.
 
 12. If part cannot be enforced; no exceptions. If any part of the Licence other
     than clause 10 cannot be enforced, the rest stays in force, and that part
