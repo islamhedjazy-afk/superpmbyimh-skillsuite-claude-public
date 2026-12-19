@@ -123,36 +123,42 @@ Skill, in the same way.
 
 9. Precedence. Where Part 1 and Part 2 conflict, Part 1 prevails.
 
-10. Excluded Area. Notwithstanding any other provision of the Licence,
-    including the worldwide grants in sections 2 and 3 of Part 2, the Licence
-    does not, in any shape or form, grant any permission to use, reproduce,
-    prepare Derivative Works of, display, perform, sublicense, distribute or
-    otherwise exploit the Software or Derivative Works within the Excluded
-    Area. "The Excluded Area" means the State of Israel and its territories;
-    the territories occupied by Israel; the Israeli settlements of any kind;
-    and the Palestinian territories where Israel exercises control, in whole
-    or in part. You may not give, distribute or make available a copy of the
-    Software or of a Derivative Work to anyone for use within the Excluded
-    Area. Under clause 3 this clause applies to every Derivative Work. It
-    applies to the Software and Derivative Works only, not to third-party
-    materials under clause 5.
+10. Excluded Area. Notwithstanding any other provision of the Licence, including
+    the worldwide grants in sections 2 and 3 of Part 2, the Licence does not, in
+    any shape or form, grant any permission to use, reproduce, prepare
+    Derivative Works of, display, perform, sublicense, distribute or otherwise
+    exploit the Software or Derivative Works within the Excluded Area. "The
+    Excluded Area" means the State of Israel and its territories; the
+    territories occupied by Israel; the Israeli settlements of any kind; and the
+    Palestinian territories where Israel exercises control, in whole or in part.
+    You may not give, distribute or make available a copy of the Software or of
+    a Derivative Work to anyone for use within the Excluded Area. Under clause 3
+    this clause applies to every Derivative Work. It applies to the Software and
+    Derivative Works only, not to third-party materials under clause 5. Making
+    the Software or a Derivative Work publicly available, such as in a public
+    repository, is not by itself giving it for use within the Excluded Area, but
+    it grants no permission to anyone within the Excluded Area to obtain,
+    install or use it.
 
-11. Ending for the Excluded Area. Clause 4's notice and cure period do not
-    apply to a breach of clause 10. Notwithstanding that the grants in Part 2
-    are stated to be irrevocable, your rights under the Licence end
-    immediately and without notice if you breach clause 10; you must then
-    stop using the Software and Derivative Works and delete all copies you
-    hold. Where you are a Legal Entity, your rights end also for any use on
-    its behalf. Clauses 6, 8, 10, 11 and 12 of Part 1 and sections 6, 7 and 8
-    of Part 2 continue after your rights end, however they end.
+11. Ending for the Excluded Area. Clause 4's notice and cure period do not apply
+    to a breach of clause 10. Notwithstanding that the grants in Part 2 are
+    stated to be irrevocable, your rights under the Licence end immediately and
+    without notice if you breach clause 10; you must then stop using the
+    Software and Derivative Works and delete all copies you hold. Where a Legal
+    Entity's rights end, they also end for any use of the Software or Derivative
+    Works on that Legal Entity's behalf, and every individual who used them on
+    its behalf must delete every copy used for that purpose. Clauses 6, 8, 9,
+    10, 11 and 12 of Part 1 and sections 6, 7 and 8 of Part 2 continue after
+    your rights end, however they end.
 
-12. If part cannot be enforced; no exceptions. If any part of the Licence
-    other than clause 10 cannot be enforced, the rest stays in force, and that
-    part applies as far as the law allows. Clause 10 is not severable and may
-    not be narrowed: if it cannot be enforced as written against any
-    individual or Legal Entity, the Licence ends for that individual or Legal
-    Entity, including for any use on a Legal Entity's behalf, and grants no
-    permission at all, anywhere; clause 11 then applies to them. It stays in
+12. If part cannot be enforced; no exceptions. If any part of the Licence other
+    than clause 10 cannot be enforced, the rest stays in force, and that part
+    applies as far as the law allows. Clause 10 is not severable and may not be
+    narrowed: if it cannot be enforced as written against any individual or
+    Legal Entity, the Licence ends for that individual or Legal Entity,
+    including for any use on that Legal Entity's behalf, and grants no
+    permission at all, anywhere; the duties and the continuing clauses of clause
+    11 then apply to them as if their rights had ended under it. It stays in
     force for everyone else. Subject to this clause, the Licence grants no
     exception to any individual or Legal Entity.
 
