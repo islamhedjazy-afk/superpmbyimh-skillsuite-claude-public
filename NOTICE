@@ -4,14 +4,18 @@ Copyright 2026 Islam Muhammad Salaheldin Hegazy <islam.hedjazy@gmail.com>
 
 Licensed under the SuperPM Licence with No-Resale Condition, version 1.1
 (see the LICENSE file).
+Official repository:
+https://github.com/islamhedjazy-afk/superpmbyimh-skillsuite-claude-public
 
-"SuperPM" and "SuperPM by IMH" are names of the Licensor. No right to use
-them is granted (LICENSE, Part 1, clause 6).
+"SuperPM" and "SuperPM by IMH" are names of the Licensor. Except as LICENSE,
+Part 1, clause 6 and Part 2, section 6 allow, no right to use them is granted.
 
 The SuperPM by IMH logo, icons and other brand artwork are not part of the
 Software and are not licensed under the LICENSE file. All rights in them are
 reserved, including copyright and trade mark rights, registered or not (LICENSE,
-Part 1, clause 6). The Licensor gives no right to use this artwork, or anything
+Part 1, clause 6). Except as LICENSE, Part 1, clause 6 allows (among other
+things, passing it on unchanged as part of an unmodified copy of the Software),
+the Licensor gives no right to use this artwork, or anything
 confusingly similar to it, in a Derivative Work, including a locally customised
 variant of the Software, or in any other work, or in any way likely to cause
 confusion about the origin of the Software or of any other software, or to
@@ -20,17 +24,24 @@ suggest that other software comes from, or is endorsed by, the Licensor.
 --------------------------------------------------------------------------------
 Third-party materials distributed with the Software
 --------------------------------------------------------------------------------
-The SuperPM No-Resale Condition does not apply to these materials. Each stays
-under its own licence.
+Part 1 of the LICENSE (the SuperPM No-Resale Condition, including the Excluded
+Area in clauses 10 to 12) does not apply to these materials. Each stays under
+its own licence.
 
 1. Summary of the 2020 Scrum Guide
    File: skills/superpm-sm/references/scrum-guide-2020.md
    A summary, in the suite's own words, of "The 2020 Scrum Guide" by
    Ken Schwaber and Jeff Sutherland (https://scrumguides.org).
+   © 2020 Ken Schwaber and Jeff Sutherland.
    The Scrum Guide is licensed under the Creative Commons
    Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0),
    https://creativecommons.org/licenses/by-sa/4.0/. The summary is an
    adaptation of it and is offered under the same licence, CC BY-SA 4.0.
+
+2. The 2020 Scrum Guide, official PDF, unmodified
+   File: skills/superpm-sm/references/2020-Scrum-Guide-US.pdf
+   © 2020 Ken Schwaber and Jeff Sutherland. Licensed under CC BY-SA 4.0,
+   https://creativecommons.org/licenses/by-sa/4.0/.
 
 --------------------------------------------------------------------------------
 Not part of the Software
@@ -45,8 +56,10 @@ The skills' scripts call these when they run. They are installed separately,
 are not part of the Software, and stay under their own licences:
 MPXJ (LGPL-2.1-or-later) with JPype (Apache-2.0); olefile (BSD 2-Clause);
 python-pptx (MIT); openpyxl (MIT); matplotlib (Matplotlib licence,
-BSD-style); docx for Node.js (MIT); JSZip (MIT or GPL-3.0).
+based on the PSF licence); docx, the Node.js package (MIT); JSZip (MIT or GPL-3.0).
 
 Microsoft Project is a product of Microsoft Corporation and is not included.
 SuperPM by IMH is not affiliated with or endorsed by Microsoft, Atlassian,
-Scrum.org or Anthropic.
+Scrum.org, Scrum Alliance, the Project Management Institute, the PCI Security
+Standards Council, Gartner or Anthropic, or by any regulator or authority the
+skills refer to, such as SAMA, the NCA or the Central Bank of Egypt.
