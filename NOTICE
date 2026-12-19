@@ -13,12 +13,13 @@ Part 1, clause 6 and Part 2, section 6 allow, no right to use them is granted.
 The SuperPM by IMH logo, icons and other brand artwork are not part of the
 Software and are not licensed under the LICENSE file. All rights in them are
 reserved, including copyright and trade mark rights, registered or not (LICENSE,
-Part 1, clause 6). Except as LICENSE, Part 1, clause 6 allows (passing it
-on unchanged as part of an unmodified copy of the Software), the Licensor gives no right to use this artwork, or anything
-confusingly similar to it, in a Derivative Work, including a locally customised
-variant of the Software, or in any other work, or in any way likely to cause
-confusion about the origin of the Software or of any other software, or to
-suggest that other software comes from, or is endorsed by, the Licensor.
+Part 1, clause 6). Except as LICENSE, Part 1, clause 6 allows (passing it on
+unchanged as part of an unmodified copy of the Software), the Licensor gives no
+right to use this artwork, or anything confusingly similar to it, in a
+Derivative Work, including a locally customised variant of the Software, or in
+any other work, or in any way likely to cause confusion about the origin of the
+Software or of any other software, or to suggest that other software comes from,
+or is endorsed by, the Licensor.
 
 --------------------------------------------------------------------------------
 Third-party materials distributed with the Software
@@ -56,11 +57,11 @@ terms. The LICENSE file does not cover it.
 --------------------------------------------------------------------------------
 Third-party software the skills use but do not include
 --------------------------------------------------------------------------------
-The skills' scripts call these when they run. They are installed separately,
-are not part of the Software, and stay under their own licences:
-MPXJ (LGPL-2.1-or-later) with JPype (Apache-2.0); olefile (BSD 2-Clause);
-python-pptx (MIT); openpyxl (MIT); matplotlib (Matplotlib licence,
-based on the PSF licence); docx, the Node.js package (MIT); JSZip (MIT or GPL-3.0).
+The skills' scripts call these when they run. They are installed separately, are
+not part of the Software, and stay under their own licences: MPXJ
+(LGPL-2.1-or-later) with JPype (Apache-2.0); olefile (BSD 2-Clause); python-pptx
+(MIT); openpyxl (MIT); matplotlib (Matplotlib licence, based on the PSF
+licence); docx, the Node.js package (MIT); JSZip (MIT or GPL-3.0).
 
 Microsoft Project is a product of Microsoft Corporation and is not included.
 SuperPM by IMH is not affiliated with or endorsed by Microsoft, Atlassian,
