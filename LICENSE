@@ -3,7 +3,7 @@ Copyright 2026 Islam Muhammad Salaheldin Hegazy <islam.hedjazy@gmail.com>
 "IMH" is the abbreviation of the name of Islam Muhammad Salaheldin Hegazy.
 
 This software is licensed under the SuperPM Licence with No-Resale Condition,
-version 1.1 (identifier: LicenseRef-SuperPM-1.1). This licence is based on the
+version 1.2 (identifier: LicenseRef-SuperPM-1.2). This licence is based on the
 Apache License, Version 2.0, and differs from it: the condition in Part 1 below
 is added and prevails. It is not the Apache License, and the Apache Software
 Foundation has not issued, reviewed or endorsed it.
@@ -16,7 +16,7 @@ The SuperPM MPP connector for Windows is a separate download with its own
 terms. It is not part of the Software and this licence does not cover it.
 
 ================================================================================
-PART 1: SuperPM No-Resale Condition, version 1.1
+PART 1: SuperPM No-Resale Condition, version 1.2
 ================================================================================
 
 This Licence has two parts, and both are part of it: Part 1, the SuperPM
@@ -68,12 +68,19 @@ Skill, in the same way.
    the Licensor. A Contribution (section 5 of Part 2) is licensed to the
    Licensor under Part 2 alone.
 
-4. Ending. Your rights under the Licence end automatically if you breach this
-   condition and do not cure the breach within 32 days of written notice from
-   the Licensor. Written notice may be given by email to an address you have
-   made known to the Licensor, or by a public notice in the Software's official
-   repository (named below, after clause 12) that identifies the breach. When
-   your rights end under this clause:
+4. Ending. Your rights under the Licence end in one of two ways.
+   At once. They end automatically, immediately and without notice, if you:
+   (i)  Sell the Software or a Derivative Work; or
+   (ii) remove, hide or alter the Author Credit (clause 13), or present the
+        Software or a Derivative Work as created by you or by anyone other than
+        the Licensor, except for the changes you made yourself.
+   Rights that end this way return only if the Licensor agrees in writing.
+   After notice. For any other breach of the Licence, they end automatically if
+   you do not cure the breach within 32 days of written notice from the
+   Licensor. Written notice may be given by email to an address you have made
+   known to the Licensor, or by a public notice in the Software's official
+   repository (named below, after clause 13) that identifies the breach.
+   When your rights end under this clause:
    (a) you must stop using the Software and Derivative Works and delete all
        copies you hold;
    (b) where you are a Legal Entity, any right of any individual to use the
@@ -102,14 +109,15 @@ Skill, in the same way.
    way likely to cause confusion about the origin of the Software or of any
    other software, or to suggest that other software comes from, or is endorsed
    by, the Licensor. This does not limit what section 6 of Part 2 allows for
-   describing the origin of the Work. Three things are allowed without
+   describing the origin of the Work. Four things are allowed without
    permission: (a) leaving the name "SuperPM by IMH" where the Software itself
    writes it into an output; (b) passing on the Licensor's logos, icons and
    artwork unchanged, as part of an unmodified copy of the Software; (c) keeping
    the Skills' own names, which begin with "superpm-", in a Derivative Work,
    despite the restriction above on the name "SuperPM", as long as the
    Derivative Work as a whole carries a different name and is not presented as
-   the Licensor's or as endorsed by the Licensor.
+   the Licensor's or as endorsed by the Licensor; (d) giving the credit that
+   clause 13 requires.
 
 7. mppkit. "mppkit" means the code and files in the folder
    skills/superpm-mpp-mobile/mppkit, in whole or in part, wherever they are
@@ -157,8 +165,8 @@ Skill, in the same way.
     Entity's rights end, any right of any individual to use the Software or
     Derivative Works on that Legal Entity's behalf ends too, and every
     individual who used them on its behalf must delete every copy used for that
-    purpose. Clauses 6, 8, 9, 10, 11 and 12 of Part 1 and sections 6, 7 and 8 of
-    Part 2 continue after your rights end, however they end.
+    purpose. Clauses 6, 8, 9, 10, 11, 12 and 13 of Part 1 and sections 6, 7 and
+    8 of Part 2 continue after your rights end, however they end.
 
 12. If part cannot be enforced; no exceptions. If any part of the Licence other
     than clause 10 cannot be enforced, the rest stays in force, and that part
@@ -170,6 +178,22 @@ Skill, in the same way.
     11 then apply to them as if their rights had ended under it. It stays in
     force for everyone else. Subject to this clause, the Licence grants no
     exception to any individual or Legal Entity.
+
+13. Credit to the author.
+    (a) "Author Credit" means the author lines in the files of the Software: the
+        name "SuperPM by IMH", the copyright line and the link to the official
+        repository. You must keep it in every file, or part of a file, that you
+        copy or adapt.
+    (b) If you give a Derivative Work to others, or make it available to them,
+        it must also show this credit where its users will see it: "Based on
+        SuperPM by IMH, created by Islam Muhammad Salaheldin Hegazy", with the
+        link to the official repository.
+    (c) The credit in (b) must appear at the top of the README or description,
+        on any page where the Derivative Work is listed or downloaded, and in
+        the first reply of each conversation. There it replaces the line "Thank
+        you for using SuperPM by IMH".
+    (d) No credit is needed in the documents, plans and reports you produce by
+        using the Software (clause 2).
 
 Licensor: Islam Muhammad Salaheldin Hegazy ("IMH") (islam.hedjazy@gmail.com).
 Software: SuperPM by IMH.
@@ -362,6 +386,6 @@ http://www.apache.org/licenses/
 
    Copyright 2026 Islam Muhammad Salaheldin Hegazy
 
-   Licensed under the SuperPM Licence with No-Resale Condition, version 1.1,
+   Licensed under the SuperPM Licence with No-Resale Condition, version 1.2,
    which is based on the Apache License, Version 2.0. You may not use this
    file except in compliance with that licence.
